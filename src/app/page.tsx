@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Banner from './components/Banner';
 import InfoStrip from './components/InfoStrip';
 import About from './components/About';
+import Contact from './components/Contact';
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <Banner />
         <InfoStrip />
         <About />
+        <Contact />
       </main>
     </>
   );
