@@ -2,6 +2,7 @@
 import type { Metadata } from 'next';
 import { Archivo_Black, Plus_Jakarta_Sans } from 'next/font/google';
 import Script from 'next/script';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 
 const archivoBlack = Archivo_Black({
@@ -39,6 +40,7 @@ export default function RootLayout({
       <body className={`${archivoBlack.variable} ${plusJakartaSans.variable}`}
             style={{ fontFamily: 'var(--F-body)' }}>
         {children}
+        <SpeedInsights />
         <Script id="scroll-reveal" strategy="afterInteractive">{`
           const els = document.querySelectorAll('.reveal');
           const io = new IntersectionObserver(entries => {
