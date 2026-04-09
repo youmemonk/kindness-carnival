@@ -2,6 +2,7 @@
 import type { Metadata } from 'next';
 import { Archivo_Black, Plus_Jakarta_Sans } from 'next/font/google';
 import Script from 'next/script';
+import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 
 const archivoBlack = Archivo_Black({
@@ -51,6 +52,7 @@ export default function RootLayout({
           }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
           els.forEach(el => io.observe(el));
         `}</Script>
+        <Analytics />
       </body>
     </html>
   );
